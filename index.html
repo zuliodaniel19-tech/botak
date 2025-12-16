@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>FurniMarket | Digital Furniture</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkLogin()">
+
+<!-- NAVBAR -->
+<nav>
+  <h2>FurniMarket</h2>
+  <div class="menu">
+    <button onclick="logout()" id="logoutBtn">Logout</button>
+  </div>
+</nav>
+
+<!-- LOGIN -->
+<div class="login-box" id="loginBox">
+  <h2>Login</h2>
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="content" class="hidden">
+  <header class="hero">
+    <h1>Furniture Modern Berkualitas</h1>
+    <p>Solusi Digital Marketing Furnitur Terbaik</p>
+  </header>
+
+  <section class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7">
+      <h3>Sofa Minimalis</h3>
+      <p class="price">Rp 3.500.000</p>
+      <button>Beli</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5">
+      <h3>Meja Kayu Jati</h3>
+      <p class="price">Rp 2.000.000</p>
+      <button>Beli</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1616627986861-1d6dbf16b5cf">
+      <h3>Kursi Makan</h3>
+      <p class="price">Rp 750.000</p>
+      <button>Beli</button>
+    </div>
+  </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
